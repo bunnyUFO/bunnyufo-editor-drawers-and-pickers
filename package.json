@@ -1,6 +1,6 @@
 {
   "name": "com.bunnyufo.editor-drawers-and-pickers",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "displayName": "BunnyUfo Editor Drawers and Pickers",
   "description": "Custom property drawers and picker windows for the Unity Inspector.",
   "unity": "6000.1",
